@@ -25,7 +25,7 @@ HTTP/1.1 401 Unauthorized
 ```
 HTTP/1.1 200 OK
 ```
-#### error case
+### error case
 - 채널이 존재하지 않는 경우
 ```
 HTTP/1.1 404 not found
@@ -72,7 +72,7 @@ HTTP/1.1 200 OK
 ```
 workspace에 추가되어있는 bot들도 모두 포함이 되며, bot들은 email이 null로 표기될 수 있습니다.
 
-#### error case
+### error case
 - 서버와 슬랙의 연결이 원할하지 않는 경우
 ```
 HTTP/1.1 500 internal server error
